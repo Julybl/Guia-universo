@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06152f">
+  <meta name="description" content="Guía interactiva oficial de Universe Football: estadísticas, movimiento, duelos, tiros, defensa y entrenamiento.">
+  <title>Universo Football — Guía oficial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
+  <div class="progress-track"><span id="progress"></span></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Universe Football inicio">
+      <span class="brand-mark">U<span>+</span></span>
+      <span class="brand-copy">UNIVERSO <b>FOOTBALL</b><small>GUÍA OFICIAL</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#stats">STATS</a><a href="#movimiento">CANCHA</a><a href="#duelos">DUELOS</a><a href="#tiros">TIROS</a><a href="#entrenamiento">TRAINING</a>
+    </nav>
+    <a class="top-cta" href="#guia">EXPLORAR GUÍA <span>↗</span></a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-grid"></div><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><i></i> GUÍA OFICIAL <span>•</span> TEMPORADA ROLEPLAY</div>
+        <p class="hero-kicker">EL JUEGO ES TUYO</p>
+        <h1>UNIVERSO<br><em>FOOTBALL</em></h1>
+        <p class="hero-subtitle">Guía rápida de nuestro grupo</p>
+        <p class="hero-description">Todo lo que necesitas saber sobre los sistemas, las estadísticas y las mecánicas de juego para dominar la cancha. Una guía completa para jugadores y aficionados del rol.</p>
+        <div class="hero-actions"><a href="#guia" class="btn-primary">ENTRAR AL JUEGO <span>↗</span></a><a href="#stats" class="text-link">DESCUBRIR MECÁNICAS <span>↓</span></a></div>
+        <div class="hero-meta"><span><b>20</b> PÁGINAS DE GUÍA</span><span><b>06</b> STATS PRINCIPALES</span><span><b>01</b> UN SOLO OBJETIVO: GANAR</span></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="stadium-ring ring-a"></div><div class="stadium-ring ring-b"></div>
+        <div class="stadium-lines"></div>
+        <div class="ball-wrap"><div class="ball-shadow"></div><div class="football"><div class="ball-panel p1"></div><div class="ball-panel p2"></div><div class="ball-panel p3"></div><div class="ball-panel p4"></div><div class="ball-panel p5"></div></div></div>
+        <div class="floating-tag tag-speed"><span>01 / TALENTO</span><b>VELOCIDAD</b><i>MÁXIMO ESFUERZO</i></div>
+        <div class="floating-tag tag-match"><span>SISTEMA EN VIVO</span><b>ROLEPLAY<br></b><i>JUEGA CON UN PROPÓSITO</i></div>
+        <div class="crosshair">+</div><div class="visual-caption">EST. FOR THE GAME <b>— 2026</b></div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><div class="scroll-line"><i></i></div><span>01 / 20</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Conceptos clave"><div class="ticker-track"><span>CONTROL</span>✦<span>PRECISIÓN</span>✦<span>ESTRATEGIA</span>✦<span>VELOCIDAD</span>✦<span>DOMINA LA CANCHA</span>✦<span>CONTROL</span>✦<span>PRECISIÓN</span>✦<span>ESTRATEGIA</span>✦<span>VELOCIDAD</span>✦<span>DOMINA LA CANCHA</span>✦</div></section>
+
+    <div class="page-shell" id="guia">
+      <aside class="side-index">
+        <div class="index-label">CONTENIDO DE LA GUÍA</div>
+        <a class="index-link active" href="#stats"><span>01</span> Los 6 stats</a>
+        <a class="index-link" href="#arqueros"><span>02</span> Stats del portero</a>
+        <a class="index-link" href="#movimiento"><span>03</span> Movimiento</a>
+        <a class="index-link" href="#zonas"><span>04</span> Zonas tácticas</a>
+        <a class="index-link" href="#duelos"><span>05</span> Sistema de duelos</a>
+        <a class="index-link" href="#turnos"><span>06</span> Turnos</a>
+        <a class="index-link" href="#tiros"><span>07</span> Bloqueo y tiros</a>
+        <a class="index-link" href="#marcaje"><span>08</span> Marcaje</a>
+        <a class="index-link" href="#entrenamiento"><span>09</span> Entrenamiento</a>
+        <a class="index-link" href="#lesiones"><span>10</span> Lesiones y faltas</a>
+        <a class="index-link" href="#extras"><span>11</span> Mecánicas extra</a>
+        <div class="index-note"><span class="pulse-dot"></span> SISTEMA ACTIVO <small>UNIVERSE FOOTBALL</small></div>
+      </aside>
+
+      <div class="content">
+        <section class="section-block" id="stats">
+          <div class="section-head reveal"><div><span class="section-no">01 — ESTADÍSTICAS</span><h2>LOS 6 STATS <i>DEL JUEGO</i></h2><p>En el rol contamos con 6 stats en general, ya sea para arquero como para los jugadores.</p></div><div class="head-watermark">06</div></div>
+          <div class="stats-grid">
+            <article class="stat-card reveal"><div class="stat-top"><span>01 / MOVEMENT</span><b>↗</b></div><div class="stat-icon">➤</div><h3>Velocidad</h3><p>Stat que se caracteriza por ser la más versátil, permitiéndole al jugador poder hacer una marca a otro, avanzar, regatear o robar el balón.</p><div class="stat-bar"><i style="--w:92%"></i></div></article>
+            <article class="stat-card reveal"><div class="stat-top"><span>02 / TECHNIQUE</span><b>↗</b></div><div class="stat-icon">◈</div><h3>Regate</h3><p>Stat que te permite evadir a los jugadores en los duelos 1v1, pudiendo ser aplicada con el balón o sin él.</p><ul><li><b>Con balón:</b> Normal.</li><li><b>Sin balón:</b> Fintas que hace el jugador con el cuerpo para confundir y evadir al rival.</li></ul><div class="stat-bar"><i style="--w:78%"></i></div></article>
+            <article class="stat-card reveal"><div class="stat-top"><span>03 / FINISHING</span><b>↗</b></div><div class="stat-icon">◎</div><h3>Tiro</h3><p>La única stat que sirve para marcar goles, pudiendo ser remates de cabeza, voleas, chilenas, etc. Esta stat solo se usa para eso: meter goles y tirar al arco, nada más.</p><div class="stat-bar"><i style="--w:88%"></i></div></article>
+            <article class="stat-card reveal"><div class="stat-top"><span>04 / VISION</span><b>↗</b></div><div class="stat-icon">⌖</div><h3>Campo de Visión</h3><p>Stat que se encarga del análisis de campo y de movimientos. Con esta stat puedes ejecutar pases lejanos, centros, defender jugadas y avanzar mediante un análisis de camino más corto a tomar, aplicando a cortas distancias como 2 casillas a avanzar, no largas.</p><div class="stat-bar"><i style="--w:83%"></i></div></article>
+            <article class="stat-card reveal"><div class="stat-top"><span>05 / DEFENSE</span><b>↗</b></div><div class="stat-icon">⬡</div><h3>Defensa</h3><p>Como su nombre bien lo indica, es la stat que se usa solamente para defender. Con esta stat puedes hacer marcas al jugador rival, puntear balones como haría un defensa, duelos defensivos rivales y despejar balones, ya sea con la cabeza, pecho o pie.</p><div class="stat-bar"><i style="--w:86%"></i></div></article>
+            <article class="stat-card reveal"><div class="stat-top"><span>06 / PHYSICAL</span><b>↗</b></div><div class="stat-icon">✳</div><h3>Fuerza</h3><p>Stat que se usa para duelos físicos, se puede usar tanto para defensa como para ataque. En defensa se aplica la típica de "me tiro a barrer con fuerza" o "voy al choque hombro con hombro". En ataque aplica la de "avanzo y voy al choque hombro con hombro para dejarlo de lado" o "retengo el balón con mi físico mientras sigo avanzando".</p><div class="stat-bar"><i style="--w:80%"></i></div></article>
+          </div>
+        </section>
+
+        <section class="section-block" id="arqueros">
+          <div class="section-head reveal"><div><span class="section-no">02 — ARQUEROS</span><h2>EL ÚLTIMO <i>MURO</i></h2><p>Stats especiales del portero.</p></div><div class="head-watermark">GK</div></div>
+          <div class="keeper-grid">
+            <article class="keeper-card reveal"><span>GK / 01</span><h3>Velocidad</h3><p>Lo mismo que la anterior.</p></article>
+            <article class="keeper-card reveal"><span>GK / 02</span><h3>Reflejos</h3><p>Stat que inicia todos los duelos vs los tiros, esta stat determina si el arquero puede reaccionar al tiro o si en su defecto queda quieto, recibiendo un gol crítico.</p></article>
+            <article class="keeper-card reveal"><span>GK / 03</span><h3>Retención</h3><p>Stat que se activa si el arquero reacciona. Esta stat determina si el arquero logra retener (atrapar) el balón o no.</p></article>
+            <article class="keeper-card reveal"><span>GK / 04</span><h3>Bloqueo</h3><p>Stat que se activa si el arquero reacciona. Si llega a ganar el duelo, genera un rebote con 4 posibles resultados: balón al córner, balón a un aliado, balón a un enemigo o balón muerto (sin posesión, obligando al resto a buscarlo).</p></article>
+            <article class="keeper-card reveal"><span>GK / 05</span><h3>Pase</h3><p>Stat que le permite al arquero desencadenar pases, siempre y cuando los jugadores aliados estén lejos (+ de 2 casillas).</p></article>
+            <article class="keeper-card reveal"><span>GK / 06</span><h3>Tiro</h3><p>Misma stat que los jugadores.</p></article>
+          </div>
+        </section>
+
+        <section class="section-block" id="movimiento">
+          <div class="section-head reveal"><div><span class="section-no">03 — MOVIMIENTO</span><h2>LEE EL CAMPO.<br><i>ROMPE LÍNEAS.</i></h2><p>La cancha está dividida en 8 casillas en total, organizadas en cuatro zonas por cada lado.</p></div><div class="head-watermark">08</div></div>
+          <div class="pitch-panel reveal">
+            <div class="pitch-label"><span>TACTICAL BOARD</span><span>8 ZONAS / 2 CAMPOS</span></div>
+            <div class="pitch" id="pitch">
+              <div class="pitch-midline"></div><div class="pitch-circle"></div>
+              <div class="pitch-half"><div class="pitch-box"></div><div class="pitch-smallbox"></div><span class="goal goal-left"></span></div>
+              <div class="pitch-half right"><div class="pitch-box"></div><div class="pitch-smallbox"></div><span class="goal goal-right"></span></div>
+              <div class="zone-grid">
+                <div class="zone area"><small>01</small><b>ÁREA</b><em>RIVAL</em></div><div class="zone defense"><small>02</small><b>DEFENSA</b><em>RIVAL</em></div><div class="zone middle"><small>03</small><b>MEDIO</b><em>RIVAL</em></div><div class="zone attack"><small>04</small><b>DELANTERA</b><em>RIVAL</em></div>
+                <div class="zone attack ally"><small>05</small><b>DELANTERA</b><em>ALIADA</em></div><div class="zone middle ally"><small>06</small><b>MEDIO</b><em>ALIADA</em></div><div class="zone defense ally"><small>07</small><b>DEFENSA</b><em>ALIADA</em></div><div class="zone area ally"><small>08</small><b>ÁREA</b><em>ALIADA</em></div>
+              </div>
+              <div class="player-dot player-a"></div><div class="player-dot player-b"></div><div class="ball-dot"></div>
+            </div>
+            <div class="pitch-legend"><span><i class="legend-dot blue"></i> EQUIPO ALIADO</span><span><i class="legend-dot white"></i> EQUIPO RIVAL</span><span><i class="legend-dot ball"></i> BALÓN</span></div>
+          </div>
+          <div class="movement-rules">
+            <article class="move-rule reveal"><span class="rule-number">01</span><div><h3>Avance de 1 casilla</h3><p>No consume ninguna stat.</p></div><b class="rule-arrow">→</b></article>
+            <article class="move-rule reveal"><span class="rule-number">02</span><div><h3>Avance de 2 o más casillas</h3><p>Obliga a utilizar la stat de Velocidad.</p></div><b class="rule-arrow">→</b></article>
+          </div>
+          <div class="example-grid">
+            <div class="example-box reveal"><span>EJEMPLO / 01</span><p>Miraba el partido con tranquilidad, avanzando de defensa aliada a medio aliado para achicar campo.</p><small>En este caso la acción no consume ninguna stat, ya que solo avanzó una casilla.</small></div>
+            <div class="example-box reveal"><span>EJEMPLO / 02</span><p>Apenas se hizo el saque inicial, avancé con mi velocidad para llegar al medio rival y molestar a los demás jugadores, dando apoyo en el ataque a mis aliados.</p></div>
+          </div>
+          <div class="info-strip reveal">Para resolver el movimiento, se toma en cuenta la cantidad de casillas recorridas sin contar la casilla actual.</div>
+          <p class="body-copy reveal">Si el recorrido es de tres casillas, se realiza una ruleta enfrentando la stat de Velocidad del jugador contra esas tres casillas.</p>
+          <div class="outcome-grid"><div class="outcome reveal"><span>01 / SI PIERDE EL DUELO</span><h3>Avance limitado</h3><p>Únicamente avanza una casilla.</p></div><div class="outcome win reveal"><span>02 / SI GANA EL DUELO</span><h3>Llega al destino</h3><p>Llega directamente a la casilla de destino.</p></div></div>
+        </section>
+
+        <section class="section-block" id="zonas">
+          <div class="section-head reveal"><div><span class="section-no">04 — TÁCTICA</span><h2>DIAGRAMA DE <i>ZONAS</i></h2><p>El posicionamiento y las estrategias de juego parten de comprender cada zona de la cancha.</p></div></div>
+          <div class="tactics reveal"><div class="tactics-title">DIAGRAMA DE ZONAS TÁCTICAS <span>FIELD MAP / UF</span></div><div class="tactics-field">
+            <div class="tactical-col area-col">Á<br>R<br>E<br>A</div><div class="tactical-col def-col">D<br>E<br>F<br>E<br>N<br>S<br>A</div><div class="tactical-col mid-col">M<br>E<br>D<br>I<br>O</div><div class="tactical-col front-col">D<br>E<br>L<br>A<br>N<br>T<br>E<br>R<br>A</div><div class="tactical-col front-col">D<br>E<br>L<br>A<br>N<br>T<br>E<br>R<br>A</div><div class="tactical-col mid-col">M<br>E<br>D<br>I<br>O</div><div class="tactical-col def-col">D<br>E<br>F<br>E<br>N<br>S<br>A</div><div class="tactical-col area-col">Á<br>R<br>E<br>A</div>
+          </div><div class="tactics-foot">PROPIEDAD DE: SU CLUB / ENTRENADOR</div></div>
+        </section>
+
+        <section class="section-block" id="duelos">
+          <div class="section-head reveal"><div><span class="section-no">05 — DUELOS</span><h2>EL DUELO <i>DECIDE TODO.</i></h2><p>Los duelos siempre son llevados a cabo mediante ruleta; en la ruleta se coloca la stat usada del jugador y se hace el duelo.</p></div><div class="head-watermark">1V1</div></div>
+          <div class="duel-types reveal"><div><span>TIPO A</span><b>Con balón</b><small>Cuando se busca la posesión del balón.</small></div><div><span>TIPO B</span><b>Sin balón</b><small>Marcajes y disputas sin posesión.</small></div></div>
+          <p class="body-copy reveal">Los duelos con balón se activan de dos maneras: si los dos jugadores están en la misma casilla, se hace el duelo de manera directa; la otra forma es si ambos jugadores avanzan para activar el duelo.</p>
+          <div class="duel-card reveal"><div class="duel-index">DUEL<br>01</div><div class="duel-content"><span>EJEMPLO 1 / DUELO DIRECTO</span><h3>Dos jugadores. Una casilla.</h3><p>Jugador X y Jugador Y están en la misma casilla. Acá se lleva a cabo el duelo. Ambos jugadores deben mandar sus post de acción con la stat a usar.</p><div class="quote-action"><b>Jugador X</b><p>Regateo a mi rival con una bicicleta.</p><small>[Insertar stat de regate del personaje]</small></div><div class="quote-action"><b>Jugador Y</b><p>Retrocedo mediante el avance y extiendo mi pie para quitarle el balón haciendo uso de mi defensa.</p><small>[Insertar stat de defensa del personaje]</small></div></div></div>
+          <div class="duel-card reveal"><div class="duel-index">DUEL<br>02</div><div class="duel-content"><span>EJEMPLO 2 / DUELO AL AVANZAR</span><h3>La conquista del espacio.</h3><p>Jugador X está en medio aliado y Jugador Y está en delantera rival. Ambos jugadores avanzan y quien gane el duelo se hace con el esférico y avanza a esa casilla.</p><div class="quote-action"><b>Jugador X</b><p>Avanza rápidamente hacia su rival y hace un zigzag explosivo para quitarle el balón con su velocidad.</p><small>[Insertar stat de velocidad del personaje]</small></div><div class="quote-action"><b>Jugador Y</b><p>Lee las intenciones del rival, gracias a eso mueve con cuidado su pie para hacer que pase de largo y avanzar.</p><small>[Insertar stat de campo de visión del personaje]</small></div><div class="info-strip">Si jugador X gana el duelo, él avanza a delantera rival y el jugador Y se queda en esa misma casilla. Si jugador Y gana el duelo, este avanza a medio rival y jugador X se queda donde estaba.</div></div></div>
+          <div class="duel-card reveal"><div class="duel-index">DUEL<br>03</div><div class="duel-content"><span>EJEMPLO 3 / INTENTO DE BLOQUEO DESDE OTRA CASILLA</span><h3>Alcanzar antes de bloquear.</h3><p>Jugador Y está en defensa rival y Jugador X en medio aliado. El jugador X no puede defender al jugador Y, por ende no puede provocar un duelo. La única manera de hacerlo es avanzar a esa casilla mediante la stat de velocidad. Para eso se tomará en cuenta la casilla + el tiro del jugador Y vs la velocidad.</p><div class="quote-action"><b>Jugador Y</b><p>Tira al arco.</p><small>[Insertar stat de tiro del personaje]</small></div><div class="quote-action"><b>Jugador X</b><p>Retrocede rápido con su velocidad para llegar al tiro.</p><small>[Insertar stat de velocidad del personaje]</small></div></div></div>
+        </section>
+
+        <section class="section-block" id="turnos">
+          <div class="section-head reveal"><div><span class="section-no">06 — TURNOS</span><h2>ORDEN Y <i>PENALIZACIONES</i></h2><p>La secuencia de acciones mantiene el orden de resolución del partido.</p></div></div>
+          <div class="turn-grid">
+            <article class="turn-card reveal"><span>01</span><div class="turn-symbol">⚽</div><h3>Prioridad balón</h3><p>Cada jugador tiene su respectivo turno y orden. Primero se le da prioridad al jugador que tiene el balón y luego al resto.</p></article>
+            <article class="turn-card reveal"><span>02</span><div class="turn-symbol">Ⅱ</div><h3>Se pausa el resto</h3><p>Si un jugador provoca un duelo, inmediatamente se pausan todos los roles y se resuelve ese duelo antes de continuar con el resto de acciones.</p></article>
+            <article class="turn-card reveal"><span>03</span><div class="turn-symbol">⚔</div><h3>Se resuelve el duelo</h3><p>El duelo se determina antes de seguir con cualquier otra acción del turno, para mantener el orden de resolución.</p></article>
+            <article class="turn-card reveal"><span>04</span><div class="turn-symbol">❄</div><h3>Perdedor congelado</h3><p>El perdedor del duelo queda congelado, es decir, pierde dos turnos en general para poder moverse.</p></article>
+          </div>
+          <div class="info-strip reveal">Los turnos corresponden únicamente a las ruletas de movimientos y duelos. Cualquier otra ruleta que se realice durante el partido no cuenta como turno.</div>
+        </section>
+
+        <section class="section-block" id="tiros">
+          <div class="section-head reveal"><div><span class="section-no">07 — TIROS</span><h2>EL ARTE DE <i>DEFINIR.</i></h2><p>Bloqueo de tiros y disparos a distancia.</p></div><div class="head-watermark">GOAL</div></div>
+          <div class="shot-layout">
+            <div class="shot-method reveal"><span class="mini-label">DEFENSIVE SYSTEM</span><h3>¿Cómo bloquear un tiro?</h3><ul class="clean-list"><li><b>Defensa:</b> Retiene el balón si gana el duelo.</li><li><b>Campo de Visión:</b> Reduce potencia del tiro en −20.</li><li><b>Velocidad:</b> 1.er duelo = rebote (70/30), 2.º duelo = −20 de potencia.</li></ul><p>Si fallas, el balón pasa de largo. Penalización: 2-3 turnos al rival para evitar el spam de bloqueos.</p></div>
+            <div class="risk-table-wrap reveal"><h3>Probabilidad de Lesión al Bloquear</h3><table><thead><tr><th>Potencia de tiro</th><th>Prob. lesión (%)</th><th>Nivel de riesgo</th></tr></thead><tbody><tr><td>0–25</td><td>5</td><td><span class="risk low">Bajo</span></td></tr><tr><td>26–50</td><td>7.5</td><td><span class="risk mid">Medio</span></td></tr><tr><td>51–75</td><td>10</td><td><span class="risk mid">Medio</span></td></tr><tr><td>76–100</td><td>12.5</td><td><span class="risk high">Alto</span></td></tr><tr><td>101+</td><td>15</td><td><span class="risk high">Alto</span></td></tr></tbody></table></div>
+          </div>
+          <div class="distance-panel reveal"><div class="panel-heading"><span>BONUS POR DISTANCIA</span><small>MODIFICADOR DE POTENCIA</small></div><div class="distance-list"><div><span>Área rival</span><b class="positive">+3%</b></div><div><span>Defensa rival</span><b>±0</b></div><div><span>Medio rival</span><b>−7%</b></div><div><span>Delantera rival</span><b>−20%</b></div><div><span>Delantera aliada</span><b>−30%</b></div><div><span>Medio campo aliada</span><b>−40%</b></div><div><span>Defensa aliada</span><b>−45%</b></div><div><span>Área aliada</span><b>−50%</b></div></div></div>
+          <div class="subsection reveal"><span class="section-no">07.2 — MODALIDAD DE TIRO</span><h3>Un disparo también puede fallar.</h3><p>El tiro solamente puede ser detenido por la stat de defensa y velocidad, pero hay veces que el tiro puede ser un chanfle y vaya directo a las gradas.</p><p>Si el tiro se hace en área, se hará una ruleta del tiro vs la casilla que deba recorrer. Si está en área es 20, si está en defensa es 40 y así sucesivamente.</p><p>Si el disparo sale con éxito, se toma en cuenta los post de los defensas que busquen detenerlo. Si sale defectuoso, el tiro sale afuera independientemente de cualquier cosa (no puede ser detenido ni rematado ni nada).</p><p>También se implementan nuevas stats para defender: Palo y Travesaño. Dependiendo de dónde se haga el tiro, estas serán sus stats.</p>
+            <table class="simple-table"><thead><tr><th>Zona</th><th>Palo</th><th>Travesaño</th></tr></thead><tbody><tr><td>Área</td><td>12</td><td>6</td></tr><tr><td>Defensa</td><td>24</td><td>12</td></tr><tr><td>Medio</td><td>48</td><td>24</td></tr></tbody></table>
+          </div>
+        </section>
+
+        <section class="section-block" id="marcaje">
+          <div class="section-head reveal"><div><span class="section-no">08 — DEFENSA</span><h2>MARCAJE: <i>NO HAY ESPACIO.</i></h2><p>Estar marcado significa que no podrás usar habilidades a menos que estas especifiquen su uso sobre marcas (como el tiro de Shidou y etc).</p></div></div>
+          <p class="body-copy reveal">Aunque es posible marcar a un jugador con balón sin desear quitárselo, existen dos tipos de marcaje: los de Seguimiento y los de Presión.</p>
+          <div class="marking-grid">
+            <article class="mark-card follow reveal"><span>MARKING / 01</span><div class="mark-icon">⌁</div><h3>Seguimiento</h3><p>Un marcaje que no impide el movimiento del marcado, sino que se arrastra la marca. Toda jugada del marcador sobre el jugador marcado si tiene balón o lo va a recibir adquiere un bonus de +20, a menos que se libren de él antes.</p><div class="mark-bonus">+20 <small>BONUS</small></div><p class="muted">Stats que aplican marcaje de seguimiento: <b>Velocidad y CV.</b></p></article>
+            <article class="mark-card pressure reveal"><span>MARKING / 02</span><div class="mark-icon">◉</div><h3>Presión</h3><p>Un marcaje más intenso que impide el movimiento del marcado si se logra el marcaje. Sin embargo, esto viene a costa de un 1/4 de la stat del marcador como falta, en cada intento de mantener este tipo de marca a un jugador sin balón.</p><p>Si el marcado posee balón, las jugadas del marcador contra él tienen +25, pero la mitad de su stat usada es añadida como probabilidad de falta.</p><div class="mark-bonus">+25 <small>BONUS</small></div><p class="muted">Stats que aplican marcaje de presión: <b>Fuerza y Defensa.</b></p></article>
+          </div>
+          <div class="info-strip reveal"><b>DUELOS CON MARCA</b> — Cuando un jugador marcado entra en duelo el rival posee una ventaja de +25; sin embargo, la stat usada por el marcador será añadida como probabilidad de falta.</div>
+        </section>
+
+        <section class="section-block" id="entrenamiento">
+          <div class="section-head reveal"><div><span class="section-no">09 — ENTRENAMIENTO</span><h2>EVOLUCIONA.<br><i>SUPERA TUS LÍMITES.</i></h2><p>Los entrenamientos son fundamentales para mejorar a los personajes y darles mejores herramientas para trabajar en partido.</p></div><div class="head-watermark">+XP</div></div>
+          <div class="training-rewards reveal"><span>PUEDES ADQUIRIR</span><b>Puntos para Stats</b><b>Técnicas nuevas</b><b>Nuevas latentes</b><b>Técnicas combinadas</b></div>
+          <div class="training-columns">
+            <article class="training-card reveal"><span>TRAINING / 01</span><h3>Puntos de entrenamiento</h3><p>Se debe hacer 2 posts o un post dividido en parte uno y parte dos medianamente largo entrenando la cualidad que uno busque mejorar (cualquier stat de tu ficha). Dependiendo el turno realizado, el usuario puede ganar de 1 a 10 puntos dependiendo de su suerte en una ruleta.</p><div class="info-strip">No puedes repetir de forma consecutiva el entrenamiento con la misma Stat; no puede ser dos días seguidos fuerza, por ejemplo.</div></article>
+            <article class="training-card reveal"><span>TRAINING / 02</span><h3>Técnicas nuevas</h3><p>El usuario le pide al administrador una lista de técnicas disponibles por el momento y, al querer una, le escribe al admin preguntando cómo debe entrenar. Este le dará unos requisitos que debe tener su post y, si al hacerlo los cumple, ¡Felicidades! Adquirió una técnica nueva.</p></article>
+            <article class="training-card reveal"><span>TRAINING / 03</span><h3>Técnicas combinadas</h3><p>Dependiendo la complejidad de las técnicas a aprender, ambos usuarios deberán hacer turnos intercalados practicando dicha técnica para luego desbloquearla, aunque esta pedirá un mínimo de stat.</p></article>
+          </div>
+          <div class="passive-grid">
+            <article class="passive-card reveal"><div class="passive-heading"><span>PASSIVE SYSTEM / 01</span><b>+3</b></div><h3>Entrenamiento pasivo</h3><p>Funciona cuando alguien manda un entrenamiento diario. Se entrena una stat como cualquier otra y, al final del post, puede ponerse una segunda Stat que cada día que se entrene aumentará la Stat elegida en +3 de forma pasiva.</p><p>El documento indica un límite de aumento en 70 en la explicación inicial y luego aclara que el máximo de aumento pasivo es hasta 100 de stat. Se conserva aquí la aclaración tal como aparece en la guía.</p><div class="example-box"><span>EJEMPLO</span><p>Olivia no entrena fuerza y la tiene en 25. Ella puede elegir la fuerza como entrenamiento pasivo para que así mientras entrena su defensa, cada día que manda entrenamiento su fuerza aumente en +3.</p></div><h4>Cosas a aclarar</h4><ol><li>No usable en stats principales (Ejemplo: Shidou Tiro, Fuerza, Vel).</li><li>Lo máximo que se puede aumentar de forma pasiva es hasta el 100 de stat; si el personaje tiene 98 y sube a 101, solo llegará a 100.</li><li>Siempre aclarar al final del post que entrenaron ese día de forma pasiva para facilitar actualizar su ficha. Si no está aclarado no será tomado en cuenta.</li><li>Stat principal = Stat que pasa los 100 Pts; más adelante se hará algo para las stats que pasan 100 pts.</li></ol></article>
+            <article class="passive-card super reveal"><div class="passive-heading"><span>PASSIVE SYSTEM / 02</span><b>+2</b></div><h3>Entrenamiento super pasivo</h3><p>Es un entrenamiento que añade +2 a la stat entrenada de forma pasiva y, a diferencia del entrenamiento pasivo normal (que tiene un límite de 100), este puede llegar hasta un límite de 200.</p><p>El entrenamiento pasivo normal sigue su curso hasta el 100, y este "entrenamiento super pasivo" funciona de forma independiente para las stats que deseen llevar más allá de ese límite.</p><div class="example-box"><span>EJEMPLO</span><p>Entrenamiento Tiro<br>Entrenamiento Pasivo defensa<br>Entrenamiento Super pasivo fuerza</p></div><h4>Cosas a aclarar</h4><ol><li>El máximo que se puede aumentar de forma super pasiva es hasta el 200 de stat.</li><li>Siempre aclarar al final del post que entrenaron ese día de forma super pasiva para facilitar actualizar su ficha. Si no está aclarado no será tomado en cuenta.</li></ol></article>
+          </div>
+        </section>
+
+        <section class="section-block" id="extras">
+          <div class="section-head reveal"><div><span class="section-no">10 — MECÁNICAS EXTRA</span><h2>EL DETALLE QUE <i>CAMBIA TODO.</i></h2><p>Nuevas habilidades, pases, tiros libres y uso de velocidad en arqueros.</p></div></div>
+          <div class="extra-grid">
+            <article class="extra-card reveal"><span>01 / REGATE</span><h3>Nuevas habilidades con Regate</h3><p>La stat de Regate, antes considerada inútil, ahora puede otorgar pases y extender el rango de pase en un cuadrado. Cuando un jugador realiza un pase raso (raz) a un compañero, el compañero puede realizar la siguiente acción:</p><blockquote>Al ver el pase, amague a salir a mi izquierda haciendo creer al defensor que yo controle el balón, pero en realidad dejo pasar el balón a mi siguiente compañero.</blockquote><p>Estos son los llamados "Pases fantasmas" o "Abro las piernas y la dejo pasar".</p></article>
+            <article class="extra-card reveal"><span>02 / DISPARO</span><h3>Pre-tiro y post-tiro</h3><p>Los delanteros ahora pueden perder el balón durante su disparo. Los jugadores que están marcados y quieren disparar, primero deben ganar un duelo antes de disparar. ¿Con qué stat le robo? Pues con una stat defensiva.</p><p>Ejemplo: Jugador Y hizo una marca de seguimiento a jugador X. Jugador X tiene una habilidad de tiro que manda a volar, pero como jugador Y lo está marcando, puede impedir que jugador X tire antes de que él accione, teniendo un duelo de defensa vs Tiro.</p></article>
+            <article class="extra-card reveal"><span>03 / PASES</span><h3>Pases Insta</h3><p>Los pases insta sirven para dar un pase seguro a un compañero y cuidar el balón. Se siguen usando igual, pero ahora para dar un segundo pase insta, el compañero debe entrar en un duelo obligatoriamente.</p></article>
+          </div>
+          <div class="subsection reveal"><span class="section-no">10.2 — TIROS LIBRES</span><h3>Directos e indirectos.</h3><div class="free-kick-grid"><article><h4>Tiro libre indirecto</h4><p>Tiro libre que se lleva a cabo igual, el ejecutador debe dar pase con C.V y ahora la barrera se conforma por el 20% de la stat de defensa del jugador.</p></article><article><h4>Tiro libre directo</h4><p>El tiro libre directo, como bien lo dice, es directo. La barrera también se conforma por el 30% de la defensa de los jugadores y el duelo que se lleva a cabo para saber si el tiro libre es bueno o no es el siguiente.</p></article><article><h4>Campo vs Barrera vs Tiro</h4><p>Si el tiro se lleva a cabo, ningún jugador puede meterse en el tiro, y si lo hace se toma el 20% de su stat total.</p></article></div></div>
+          <div class="subsection keeper-speed reveal"><span class="section-no">10.3 — VELOCIDAD EN ARQUEROS</span><h3>El portero también sale a jugar.</h3><p>Ahora los arqueros pueden usar su stat de velocidad para cortar pases o achicar.</p><div class="free-kick-grid"><article><h4>Achicar</h4><p>El portero sale al duelo vs el jugador para reducir las oportunidades de gol. Si el arquero gana esa ruleta, el duelo pasa a ser:</p><b class="formula">Tiro vs Retención / Bloqueo vs Palo vs Travesaño</b><p>Si achicar salió bien, el palo gana un valor fijo de 100 y el travesaño de 50; de lo contrario deberá reaccionar al tiro como se viene haciendo antes.</p></article><article><h4>Pases y centros</h4><p>Los arqueros pueden salir a cortar pases usando su stat de velocidad + 50% de retención para hacerse con los pases y empezar una contra si así lo desean (en área).</p><p>Si el arquero usa Velocidad + 50% de bloqueo, puede realizar un despeje y cortar los pases de igual manera, tanto en defensa como en área.</p></article></div></div>
+        </section>
+
+        <section class="section-block" id="lesiones">
+          <div class="section-head reveal"><div><span class="section-no">11 — LESIONES Y FALTAS</span><h2>RIESGO, <i>CONSECUENCIA.</i></h2><p>Se implementan tres tipos de falta: las chill, las de gravedad y las que son 100% falta.</p></div></div>
+          <div class="injury-grid">
+            <article class="injury-card reveal"><span>TYPE 01</span><h3>Chill</h3><p>Lesiones que se pueden dar por un choque, pisar mal, poner el pie para detener un balón, etc.</p><div class="prob-lines"><div><span>Grave</span><b>5</b></div><div><span>Leve</span><b>20</b></div><div><span>Sanito</span><b>50</b></div></div></article>
+            <article class="injury-card reveal"><span>TYPE 02</span><h3>Gravedad</h3><p>Lesiones que bajo el criterio del árbitro pueden ser catalogadas como "peligrosas", como buscar robar un balón a máxima velocidad, saltar y disputar un balón aéreo, etc.</p><div class="prob-lines"><div><span>Gravedad</span><b>20</b></div><div><span>Leve</span><b>15</b></div><div><span>Sanito</span><b>10</b></div></div></article>
+            <article class="injury-card severe reveal"><span>TYPE 03</span><h3>100% falta</h3><p>Posts específicamente para lesionar. Ejemplo: "Voy corriendo y busco pegarle en el tobillo".</p><p>En esos casos, la stat del jugador pasa a ser la "falta" y la falta pasa a ser "quite limpio", teniendo un valor fijo de 25.</p><div class="prob-lines"><div><span>Opción A — Grave</span><b>10</b></div><div><span>Opción A — Leve</span><b>20</b></div><div><span>Opción B — Grave</span><b>15</b></div><div><span>Opción B — Leve</span><b>6</b></div></div><div class="penalty"><b>Falta leve</b><strong>−15</strong><small>En todas las stats</small><b>Falta grave</b><strong>−40</strong><small>En todas las stats</small></div></article>
+          </div>
+          <div class="subsection reveal"><span class="section-no">11.2 — TARJETAS</span><h3>Faltas y dictado de tarjetas.</h3><p>Estos serán los dictados de las tarjetas dependiendo el tipo de falta.</p><div class="cards-table"><div class="card-col"><span class="yellow-card"></span><h4>Sanito</h4><p>90 Nada</p><p>8 Amarilla</p><p>2 Roja</p></div><div class="card-col"><span class="yellow-card"></span><h4>Falta leve</h4><p>65 Nada</p><p>25 Amarilla</p><p>10 Roja</p></div><div class="card-col"><span class="red-card"></span><h4>Falta grave</h4><p>15 Nada</p><p>60 Amarilla</p><p>35 Roja</p></div></div></div>
+        </section>
+      </div>
+    </div>
+
+    <section class="closing">
+      <div class="closing-ball">⚽</div><div class="closing-content"><span class="section-no">FULL TIME / 20</span><h2>¡NOS VEMOS<br><i>EN LA CANCHA!</i></h2><p>Gracias por leer esta guía. Esperamos que este documento haya servido para explicar de forma clara el funcionamiento de Universe Football y resolver las dudas sobre sus sistemas de juego.</p><p>Recuerda que el objetivo principal es disfrutar del rol, respetar las reglas y contribuir a una experiencia divertida y competitiva para todos.</p><b class="closing-final">Mucha suerte en tus próximos partidos y gracias por formar parte de Universe Football.</b></div>
+      <div class="credits"><span>CRÉDITOS</span><p>Diseño de presentación hecho por <b>Olivia Aiku</b></p><p>Reglas hechas por <b>la escuela de arbitraje</b></p></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">U<span>+</span></span><span class="brand-copy">UNIVERSO <b>FOOTBALL</b><small>GUIA OFICIAL</small></span></a><span>HECHO PARA DOMINAR LA CANCHA.</span><a href="#inicio">VOLVER ARRIBA ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
